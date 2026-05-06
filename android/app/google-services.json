@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "139232502759",
+    "firebase_url": "https://smart-lamp-d9a80-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "smart-lamp-d9a80",
+    "storage_bucket": "smart-lamp-d9a80.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:139232502759:android:d383367daf14f695ba9342",
+        "android_client_info": {
+          "package_name": "com.example.smart_lamp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZxtP4FzTQbel2y5sBzoYRI9bDdnHRXzg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
